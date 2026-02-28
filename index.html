@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azhan Noor Dua</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap" rel="stylesheet">
+<!-- PWA Meta -->
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.json">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{
+background:#000;
+color:#fff;
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,0.2);
+z-index:1000;
+}
+nav h1{font-size:18px;}
+nav ul{display:flex;gap:20px;list-style:none;}
+nav ul li a{
+color:#fff;text-decoration:none;font-size:14px;transition:.3s;
+}
+nav ul li a:hover{text-shadow:0 0 10px #fff;}
+
+section{padding:120px 8%;min-height:100vh;}
+
+.hero{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{font-size:36px;margin-bottom:10px;}
+.hero p{opacity:.8;margin-bottom:20px;}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.2);
+padding:20px;
+border-radius:18px;
+margin:15px 0;
+transition:.4s;
+}
+.card:hover{
+box-shadow:0 0 25px rgba(255,255,255,0.25);
+transform:translateY(-5px);
+}
+
+/* Scroll To Top Button */
+#scrollTopBtn{
+position:fixed;
+bottom:30px;
+right:30px;
+width:50px;
+height:50px;
+border-radius:50%;
+border:1px solid rgba(255,255,255,0.4);
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+color:#fff;
+font-size:20px;
+cursor:pointer;
+display:flex;
+align-items:center;
+justify-content:center;
+opacity:0;
+pointer-events:none;
+transition:0.4s;
+z-index:1000;
+}
+
+#scrollTopBtn:hover{
+background:#fff;
+color:#000;
+box-shadow:0 0 20px #fff;
+transform:translateY(-5px);
+}
+
+#scrollTopBtn.show{
+opacity:1;
+pointer-events:auto;
+}
+.arabic{
+font-family:'Amiri Quran', serif;
+font-size:30px;
+text-align:right;
+line-height:2.4;
+}
+
+.ayah-number{
+display:inline-block;
+border:1px solid #fff;
+border-radius:50%;
+padding:4px 10px;
+font-size:16px;
+margin-left:8px;
+}
+
+/* 99 Names Grid */
+.names-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+
+
+.btn{
+padding:15px 30px;
+border-radius:50px;
+border:1px solid #fff;
+background:transparent;
+color:#fff;
+cursor:pointer;
+margin:10px;
+transition:.3s;
+}
+.btn:hover{
+background:#fff;
+color:#000;
+box-shadow:0 0 20px #fff;
+}
+
+footer{
+text-align:center;
+padding:20px;
+border-top:1px solid rgba(255,255,255,0.2);
+background:rgba(255,255,255,0.05);
+}
+
+/* Responsive */
+@media(max-width:900px){
+.names-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:600px){
+.names-grid{grid-template-columns:1fr;}
+.hero h2{font-size:28px;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<h1>Azhan</h1>
+<ul>
+<li><a href="#kahf">Al-Kahf</a></li>
+<li><a href="#dhikr">Dhikr</a></li>
+<li><a href="#ramadan">Ramadan</a></li>
+<li><a href="#names">99 Names</a></li>
+
+</ul>
+</nav>
+
+<section class="hero">
+<h2>Azhan Noor Dua</h2>
+<p>All Duas in One Premium Islamic App</p>
+</section>
+
+<!-- SURAH AL-KAHF -->
+<section id="kahf">
+<h2>Surah Al-Kahf</h2>
+<div id="kahfContainer"></div>
+</section>
+
+
+<!-- DHIKR AFTER NAMAZ -->
+<section id="dhikr">
+<h2>Dhikr After Namaz</h2>
+
+<!-- 1 Ayatul Kursi -->
+<div class="card arabic">
+<strong>1. Ayatul Kursi (x1)</strong><br><br>
+اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ 
+مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ 
+يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ 
+وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ 
+وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ 
+وَلَا يَئُودُهُ حِفْظُهُمَا ۚ 
+وَهُوَ الْعَلِيُّ الْعَظِيمُ
+</div>
+
+<!-- 2 Kalima -->
+<div class="card arabic">
+<strong>2. Kalima (x1)</strong><br><br>
+لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ
+</div>
+
+<!-- 3 Tasbeeh -->
+<div class="card arabic">
+<strong>3. Tasbeeh (x33 / x33 / x34)</strong><br><br>
+سُبْحَانَ اللَّهِ ×33<br>
+الْحَمْدُ لِلَّهِ ×33<br>
+اللَّهُ أَكْبَرُ ×34
+</div>
+
+<!-- 4 Tawheed Dhikr -->
+<div class="card arabic">
+<strong>4. Tawheed Dhikr (x1)</strong><br><br>
+لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ۖ 
+لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ ۖ 
+وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
+</div>
+
+<!-- 5 Allahumma A'inni -->
+<div class="card arabic">
+<strong>5. Allahumma A'inni (x1)</strong><br><br>
+اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ
+</div>
+
+<!-- 6 Dua from Surah Ibrahim -->
+<div class="card arabic">
+<strong>6. Dua (x1)</strong><br><br>
+رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا تَقَبَّلْ دُعَاءِ<br><br>
+رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ
+</div>
+
+<!-- 7 Surah Ikhlas -->
+<div class="card arabic">
+<strong>7. Surah Al-Ikhlas (x3)</strong><br><br>
+قُلْ هُوَ اللَّهُ أَحَدٌ<br>
+اللَّهُ الصَّمَدُ<br>
+لَمْ يَلِدْ وَلَمْ يُولَدْ<br>
+وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+</div>
+
+</section>
+<!-- RAMADAN SECTION -->
+<section id="ramadan">
+<h2>Ramadan Special Ibadah</h2>
+
+<!-- 70,000 Kalima -->
+<div class="card arabic">
+<strong>70,000 × La Ilaha Illallah</strong><br><br>
+لَا إِلَٰهَ إِلَّا اللَّهُ
+<br><br>
+<p style="font-size:14px;opacity:0.8;">
+Recite abundantly during Ramadan for immense reward.
+</p>
+</div>
+
+<!-- 100,000 Astaghfirullah -->
+<div class="card arabic">
+<strong>100,000 × Astaghfirullah</strong><br><br>
+أَسْتَغْفِرُ اللَّهَ
+<br><br>
+<p style="font-size:14px;opacity:0.8;">
+Seek forgiveness continuously throughout Ramadan.
+</p>
+</div>
+
+
+</section>
+
+<!-- 99 NAMES -->
+<section id="names">
+<h2>99 Names of Allah</h2>
+<div class="names-grid" id="namesContainer"></div>
+</section>
+
+
+
+<footer>
+Created by A Mohammed Azhan © 2026
+</footer>
+
+<script>
+
+/* FULL 99 NAMES */
+const names=[
+"Ar-Rahman","Ar-Raheem","Al-Malik","Al-Quddus","As-Salam","Al-Mu'min","Al-Muhaymin","Al-Aziz","Al-Jabbar","Al-Mutakabbir",
+"Al-Khaliq","Al-Bari","Al-Musawwir","Al-Ghaffar","Al-Qahhar","Al-Wahhab","Ar-Razzaq","Al-Fattah","Al-Alim","Al-Qabid",
+"Al-Basit","Al-Khafid","Ar-Rafi","Al-Muizz","Al-Mudhill","As-Sami","Al-Basir","Al-Hakam","Al-Adl","Al-Latif",
+"Al-Khabir","Al-Halim","Al-Azim","Al-Ghafur","Ash-Shakur","Al-Ali","Al-Kabir","Al-Hafiz","Al-Muqit","Al-Hasib",
+"Al-Jalil","Al-Karim","Ar-Raqib","Al-Mujib","Al-Wasi","Al-Hakim","Al-Wadud","Al-Majid","Al-Baith","Ash-Shahid",
+"Al-Haqq","Al-Wakil","Al-Qawi","Al-Matin","Al-Wali","Al-Hamid","Al-Muhsi","Al-Mubdi","Al-Muid","Al-Muhyi",
+"Al-Mumit","Al-Hayy","Al-Qayyum","Al-Wajid","Al-Majid","Al-Wahid","Al-Ahad","As-Samad","Al-Qadir","Al-Muqtadir",
+"Al-Muqaddim","Al-Muakhkhir","Al-Awwal","Al-Akhir","Az-Zahir","Al-Batin","Al-Wali","Al-Mutaali","Al-Barr","At-Tawwab",
+"Al-Muntaqim","Al-Afuw","Ar-Ra'uf","Malik-ul-Mulk","Dhul-Jalali-wal-Ikram","Al-Muqsit","Al-Jami","Al-Ghani","Al-Mughni","Al-Mani",
+"Ad-Darr","An-Nafi","An-Nur","Al-Hadi","Al-Badi","Al-Baqi","Al-Warith","Ar-Rashid","As-Sabur"
+];
+
+const namesContainer=document.getElementById("namesContainer");
+names.forEach(n=>{
+let div=document.createElement("div");
+div.className="card";
+div.innerText=n;
+namesContainer.appendChild(div);
+});
+
+
+
+/* Load ONLY first 10 ayahs of Surah Al-Kahf */
+fetch("https://api.alquran.cloud/v1/surah/18/ar.alafasy")
+.then(res=>res.json())
+.then(data=>{
+let ayahs = data.data.ayahs.slice(0,10); // first 10 only
+
+ayahs.forEach((a,index)=>{
+let div=document.createElement("div");
+div.className="card arabic";
+div.innerHTML = `
+${a.text}
+<span class="ayah-number">${index+1}</span>
+`;
+document.getElementById("kahfContainer").appendChild(div);
+});
+});
+
+/* Show button on scroll */
+window.addEventListener("scroll", function(){
+let btn = document.getElementById("scrollTopBtn");
+if(window.scrollY > 300){
+    btn.classList.add("show");
+}else{
+    btn.classList.remove("show");
+}
+});
+
+/* Smooth scroll to top */
+function scrollToTop(){
+window.scrollTo({
+    top:0,
+    behavior:"smooth"
+});
+}
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+
+</script>
+<button id="scrollTopBtn" onclick="scrollToTop()">
+    ↑
+</button>
+
+
+
+</body>
+</html>
